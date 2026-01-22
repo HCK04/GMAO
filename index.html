@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GMAO - Système de Gestion de Maintenance pour le Service Biomédical Hospitalier">
+    <title>GMAO - Service Biomédical Hospitalier</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="navbar-brand">
+            <i class="fas fa-heartbeat"></i>
+            <span>GMAO Hospitalier</span>
+        </a>
+        <ul class="navbar-nav">
+            <li><a href="index.html" class="active">Accueil</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="login.php" class="btn btn-primary">
+            <i class="fas fa-sign-in-alt"></i> Connexion
+        </a>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-section">
+        <h1>Service Biomédical Hospitalier</h1>
+        <p>
+            Plateforme de gestion de maintenance assistée par ordinateur pour
+            assurer la disponibilité et la fiabilité des équipements médicaux.
+        </p>
+        <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+            <a href="login.php" class="btn btn-lg" style="background: white; color: var(--primary);">
+                <i class="fas fa-arrow-right"></i> Accéder au système
+            </a>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="features-section">
+        <div style="text-align: center; margin-bottom: 48px;">
+            <h2 style="color: var(--primary); margin-bottom: 12px;">Nos Services</h2>
+            <p style="max-width: 500px; margin: 0 auto;">
+                Gestion complète du cycle de vie des équipements médicaux.
+            </p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-clipboard-list"></i>
+                <h3>Inventaire</h3>
+                <p>Suivi centralisé de tous les équipements médicaux avec leurs caractéristiques techniques.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-tools"></i>
+                <h3>Maintenance Préventive</h3>
+                <p>Planification des interventions régulières pour prévenir les pannes.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-wrench"></i>
+                <h3>Maintenance Corrective</h3>
+                <p>Gestion rapide des demandes d'intervention et suivi des réparations.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-file-alt"></i>
+                <h3>Demandes d'intervention</h3>
+                <p>Interface simple pour signaler les problèmes techniques.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Suivi des Garanties</h3>
+                <p>Gestion des contrats et dates de garantie par équipement.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-history"></i>
+                <h3>Historique</h3>
+                <p>Traçabilité complète de toutes les interventions réalisées.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" style="padding: 80px 24px; background: white;">
+        <div
+            style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+            <div>
+                <h2 style="color: var(--primary); margin-bottom: 16px;">À Propos</h2>
+                <p>
+                    Notre service biomédical assure la gestion, la maintenance et la sécurité
+                    de tous les dispositifs médicaux de l'établissement.
+                </p>
+                <ul style="list-style: none; padding: 0; margin-top: 24px;">
+                    <li
+                        style="padding: 12px 0; border-bottom: 1px solid var(--gray-100); display: flex; align-items: center; gap: 12px;">
+                        <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                        Plus de 500 équipements gérés
+                    </li>
+                    <li
+                        style="padding: 12px 0; border-bottom: 1px solid var(--gray-100); display: flex; align-items: center; gap: 12px;">
+                        <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                        Équipe de techniciens qualifiés
+                    </li>
+                    <li style="padding: 12px 0; display: flex; align-items: center; gap: 12px;">
+                        <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                        Disponibilité 24h/24 pour urgences
+                    </li>
+                </ul>
+            </div>
+            <div style="text-align: center;">
+                <div
+                    style="background: linear-gradient(135deg, var(--primary), var(--primary-dark)); border-radius: 16px; padding: 48px; color: white;">
+                    <i class="fas fa-hospital" style="font-size: 3rem; margin-bottom: 20px; display: block;"></i>
+                    <h3 style="color: white; margin-bottom: 12px;">Notre Engagement</h3>
+                    <p style="color: rgba(255,255,255,0.9); margin: 0; font-size: 0.95rem;">
+                        Garantir la sécurité des patients grâce à des équipements fiables.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" style="padding: 80px 24px; background: var(--bg-body);">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="color: var(--primary); margin-bottom: 12px;">Contact</h2>
+            <p>Service Biomédical - Hôpital Universitaire</p>
+        </div>
+        <div
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; max-width: 800px; margin: 0 auto;">
+            <div class="card" style="text-align: center; padding: 32px;">
+                <i class="fas fa-phone"
+                    style="font-size: 1.5rem; color: var(--primary); margin-bottom: 16px; display: block;"></i>
+                <h4 style="margin-bottom: 8px;">Téléphone</h4>
+                <p style="margin: 0;">+212 5XX-XXXXXX</p>
+            </div>
+            <div class="card" style="text-align: center; padding: 32px;">
+                <i class="fas fa-envelope"
+                    style="font-size: 1.5rem; color: var(--primary); margin-bottom: 16px; display: block;"></i>
+                <h4 style="margin-bottom: 8px;">Email</h4>
+                <p style="margin: 0;">biomedical@hopital.ma</p>
+            </div>
+            <div class="card" style="text-align: center; padding: 32px;">
+                <i class="fas fa-map-marker-alt"
+                    style="font-size: 1.5rem; color: var(--primary); margin-bottom: 16px; display: block;"></i>
+                <h4 style="margin-bottom: 8px;">Adresse</h4>
+                <p style="margin: 0;">Bâtiment D - Service Biomédical</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p><i class="fas fa-heartbeat"></i> GMAO Hospitalier © 2024</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+
+</html>
